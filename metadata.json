@@ -1,0 +1,6 @@
+{
+  "name": "StoreAI",
+  "description": "AI-powered Shopify store builder with AI generation, live theme editor, chat assistant, and product manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

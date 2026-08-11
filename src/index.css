@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .emerald-glow {
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.15);
+  }
+  .glass {
+    background: rgba(23, 23, 23, 0.7);
+    backdrop-filter: blur(12px);
+  }
+  .sidebar-active {
+    background: linear-gradient(90deg, rgba(16, 185, 129, 0.1) 0%, rgba(16, 185, 129, 0) 100%);
+    border-left: 2px solid #10b981;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .mock-browser-ui {
+    background: #171717;
+    border-bottom: 1px solid #262626;
+  }
+}
